@@ -58,6 +58,3 @@
 [LinkedIn](https://www.linkedin.com/) | [Email](mailto:your-email@example.com)  
 
 ---
-
-## 💫 A little visual flair
-![Creative GIF](https://media.giphy.com/media/26BRzozg4TCBXv6QU/giphy.gif)
